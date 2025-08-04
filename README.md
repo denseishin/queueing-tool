@@ -160,6 +160,8 @@ Options:
 
     -l, --local
         Execute the script locally
+    -dp --depends_on JOB_ID
+        Jobs in the script are dependent on the execution of the currently running job with the id JOB_ID (from qstat)
     -b BLOCK, --block BLOCK
         Only submit/execute the specified block
     -s BLOCK SUBTASK_ID, --subtask BLOCK SUBTASK_ID
